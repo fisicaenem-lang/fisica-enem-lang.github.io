@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Professor de Física - ENEM</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: #f4f4f4;
+      color: #333;
+      line-height: 1.6;
+    }
+
+    header {
+      background: url("57e1df21-622b-4283-8a01-a642bdc3beb3.png") no-repeat center center;
+      background-size: cover;
+      height: 300px;
+      position: relative;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      color: white;
+      text-align: center;
+    }
+
+    header::after {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      height: 100%;
+      width: 100%;
+      background-color: rgba(0,0,0,0.6);
+      z-index: 0;
+    }
+
+    header h1, header p {
+      z-index: 1;
+      position: relative;
+    }
+
+    header h1 {
+      font-size: 2.8rem;
+      margin: 0;
+    }
+
+    nav {
+      background: #ffffff;
+      padding: 10px;
+      text-align: center;
+      box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+    }
+
+    nav a {
+      color: #333;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: 500;
+      transition: color 0.3s;
+    }
+
+    nav a:hover {
+      color: #1e3a8a;
+    }
+
+    section {
+      max-width: 1000px;
+      margin: auto;
+      padding: 40px 20px;
+      background: white;
+      margin-top: 20px;
+      border-radius: 8px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+    }
+
+    h2 {
+      text-align: center;
+      color: #1e3a8a;
+      margin-bottom: 30px;
+    }
+
+    .card {
+      margin-bottom: 30px;
+    }
+
+    .cta {
+      display: block;
+      width: fit-content;
+      margin: 30px auto 0;
+      background: #1e3a8a;
+      color: white;
+      padding: 12px 24px;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    .cta:hover {
+      background: #374151;
+    }
+
+    footer {
+      background: #1e3a8a;
+      color: white;
+      text-align: center;
+      padding: 20px;
+      margin-top: 40px;
+    }
+
+    a {
+      color: #1e3a8a;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div>
+      <h1>Física para o ENEM</h1>
+      <p>Clareza, simplicidade e foco na sua aprovação.</p>
+    </div>
+  </header>
+
+  <nav>
+    <a href="#sobre">Sobre</a>
+    <a href="#materiais">Matérias</a>
+    <a href="#aulas">Aulas</a>
+    <a href="#contato">Contato</a>
+  </nav>
+
+  <section id="sobre">
+    <h2>Sobre</h2>
+    <p>Sou <strong>Lucas</strong>, professor com experiência em preparação para o ENEM. Acredito que a física pode ser descomplicada com a abordagem certa. Aqui você encontrará explicações objetivas, materiais gratuitos e apoio para seus estudos.</p>
+  </section>
+
+  <section id="materiais">
+    <h2>Matérias abordadas</h2>
+
+    <div class="card">
+      <h3>Cinemática</h3>
+      <p>Aprenda a interpretar gráficos de velocidade e deslocamento, aplicar as fórmulas de MRU e MRUV e resolver problemas típicos do ENEM.</p>
+    </div>
+
+    <div class="card">
+      <h3>Eletricidade</h3>
+      <p>Conceitos de corrente, tensão, potência, além de análise de circuitos simples com resistores e associações em série e paralelo.</p>
+    </div>
+
+    <div class="card">
+      <h3>Óptica</h3>
+      <p>Reflexão, refração, espelhos e lentes. Conteúdo com foco nos fenômenos mais cobrados e sua aplicação no dia a dia.</p>
+    </div>
+
+    <div class="card">
+      <h3>Termodinâmica</h3>
+      <p>Primeira e segunda leis da termodinâmica, trocas de calor, gráficos e transformações gasosas explicadas de forma direta.</p>
+    </div>
+  </section>
+
+  <section id="aulas">
+    <h2>Aulas Particulares</h2>
+    <p style="text-align:center;">Atendimento online ou presencial, com foco em exercícios do ENEM, resumos e resolução guiada. Entre em contato para agendar sua aula.</p>
+    <a href="#contato" class="cta">Agendar Aula</a>
+  </section>
+
+  <section id="contato">
+    <h2>Contato</h2>
+    <p style="text-align:center;">
+      E-mail: <a href="mailto:lucasmduarte@usp.br">lucasmduarte@usp.br</a>
+    </p>
+  </section>
+
+  <footer>
+    <p>© 2025 - Professor Lucas | Física para o ENEM</p>
+  </footer>
+
+</body>
+</html>
